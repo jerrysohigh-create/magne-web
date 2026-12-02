@@ -1,7 +1,7 @@
 {
   "_meta": {
     "endpoint": "https://payment.magne.ai/api/v1/leaderboard",
-    "fetchedAt": "2026-12-01T21:44:30.192282+00:00"
+    "fetchedAt": "2026-12-02T17:02:24.854958+00:00"
   },
   "code": 200,
   "msg": "ok",
