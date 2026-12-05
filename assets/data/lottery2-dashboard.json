@@ -1,8 +1,8 @@
 {
   "_meta": {
     "endpoint": "https://payment.magne.ai/api/v1/dashboard",
-    "fetchedAt": "2026-12-05T17:44:06.722672+00:00",
-    "onchainFetchedAt": "2026-12-05T17:44:08.076264+00:00",
+    "fetchedAt": "2026-12-05T23:29:09.594697+00:00",
+    "onchainFetchedAt": "2026-12-05T23:29:11.133976+00:00",
     "onchainSource": "BSC chain via public RPC eth_call"
   },
   "code": 200,
