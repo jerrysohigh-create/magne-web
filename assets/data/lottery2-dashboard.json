@@ -1,14 +1,14 @@
 {
   "_meta": {
     "endpoint": "https://payment.magne.ai/api/v1/dashboard",
-    "fetchedAt": "2026-12-23T15:54:31.514071+00:00",
-    "onchainFetchedAt": "2026-12-23T15:54:33.303899+00:00",
+    "fetchedAt": "2026-12-23T20:58:43.887760+00:00",
+    "onchainFetchedAt": "2026-12-23T20:58:45.459296+00:00",
     "onchainSource": "BSC chain via public RPC eth_call"
   },
   "code": 200,
   "msg": "ok",
   "data": {
-    "totalParticipants": 821,
+    "totalParticipants": 822,
     "totalEntries": 34702,
     "totalMobile": 347,
     "currRound": 348,
