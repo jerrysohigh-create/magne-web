@@ -1,8 +1,8 @@
 {
   "_meta": {
     "endpoint": "https://payment.magne.ai/api/v1/dashboard",
-    "fetchedAt": "2026-12-26T03:24:49.722167+00:00",
-    "onchainFetchedAt": "2026-12-26T03:24:50.819101+00:00",
+    "fetchedAt": "2026-12-26T10:25:40.607961+00:00",
+    "onchainFetchedAt": "2026-12-26T10:25:41.636856+00:00",
     "onchainSource": "BSC chain via public RPC eth_call"
   },
   "code": 200,
@@ -14,7 +14,7 @@
     "currRound": 348,
     "nextDrawNeed": 98,
     "ms2Issued": 5110000.0,
-    "liquidityPrepared": 3200661.8162569734,
+    "liquidityPrepared": 3200841.8162569734,
     "baseRate": 0.02
   },
   "fieldMapping": {
